@@ -1,1 +1,1 @@
-![schema]()
+![schema](https://github.com/joyceyukang/allu_production/blob/master/wiki_imgs/Remake_ALLU.png)
